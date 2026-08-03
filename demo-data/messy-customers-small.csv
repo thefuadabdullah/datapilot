@@ -1,0 +1,41 @@
+cust_id,cust_name,customer_email,phone_number,company,cust_status,order_id,purchase_amt,currency,order_status,purchase_date
+,Sarah Connor,sarah.connor@example.com,+1 555 000 0000,Cyberdyne,active,ORD-5000,"25.100,00",USD,completed,2024-01-01
+C-1001,John Johnson,  JOHN.JOHNSON@Example.COM ,(555) 000-0001,Acme Corp,ACTIVE,ORD-5001,62.01,usd,COMPLETED,02/02/2025
+C-1002,Maria Hassan,maria.hassan@@example.com,5550000002,Northwind,Inactive,ORD-5002,"$1,102.02",EUR,pending,03-03-2026
+C-1003,James Nguyen,james3@example.com,+15550000003,Initech,prospect,ORD-5003,122.43 EUR,$,cancelled,"April 4, 2024"
+C-1004,Aisha Lee,aisha.lee@,123,Globex,churned,ORD-5004,173.04 USD,GBP,refunded,2025/5/5
+C-1005,Chen Connor,,,Umbrella,,ORD-5005,abc,,done,not-a-date
+C-1006,Omar Johnson,omar.johnson@example.com,+1 555 000 0006,Stark Industries,Active ,ORD-5006,-$7.00,USD,,7/7/24
+C-1000,  SARAH CONNOR ,sarah.connor@example.com,+1 555 000 0000,Hooli,active,ORD-5007,"284,07",usd,completed,2025-08-08
+C-1008,Noah Nguyen,  NOAH.NGUYEN@Example.COM ,5550000008,,ACTIVE,ORD-5008,$321.08,EUR,COMPLETED,09/09/2026
+C-1009,Priya Lee,priya.lee@@example.com,+15550000009,  Contoso  ,Inactive,ORD-5009,358.09,$,pending,10-10-2024
+C-1010,Lucas Connor,lucas10@example.com,123,Cyberdyne,prospect,ORD-5010,"$1,110.10",GBP,cancelled,"November 11, 2025"
+C-1011,Fatima Johnson,fatima.johnson@,,Acme Corp,churned,ORD-5011,"432.111,11",,refunded,2026/12/12
+C-1012,David Hassan,,+1 555 000 0012,Northwind,,ORD-5012,469.12 USD,USD,done,not-a-date
+C-1013,Yuki Nguyen,yuki.nguyen@example.com,(555) 000-0013,Initech,Active ,ORD-5013,abc,usd,,2/14/25
+C-1007,  ELENA HASSAN ,elena.hassan@example.com,(555) 000-0007,Globex,active,ORD-5014,-$15.00,EUR,completed,2026-03-15
+C-1015,Sarah Connor,  SARAH.CONNOR@Example.COM ,+15550000015,Umbrella,ACTIVE,ORD-5015,"580,15",$,COMPLETED,04/16/2024
+C-1016,John Johnson,john.johnson@@example.com,123,Stark Industries,Inactive,ORD-5016,$617.16,GBP,pending,17-05-2025
+C-1017,Maria Hassan,maria17@example.com,,Hooli,prospect,ORD-5017,654.17,,cancelled,"June 18, 2026"
+C-1018,James Nguyen,james.nguyen@,+1 555 000 0018,,churned,ORD-5018,"$1,118.18",USD,refunded,2024/7/19
+C-1019,Aisha Lee,,(555) 000-0019,  Contoso  ,,ORD-5019,655.37 EUR,usd,done,not-a-date
+C-1020,Chen Connor,chen.connor@example.com,5550000020,Cyberdyne,Active ,ORD-5020,765.20 USD,EUR,,9/21/26
+C-1014,  SOFIA LEE ,sofia.lee@example.com,5550000014,Acme Corp,active,ORD-5021,abc,$,completed,2024-10-22
+C-1022,Elena Hassan,  ELENA.HASSAN@Example.COM ,123,Northwind,ACTIVE,ORD-5022,"839.122,22",GBP,COMPLETED,11/23/2025
+C-1023,Noah Nguyen,noah.nguyen@@example.com,,Initech,Inactive,ORD-5023,"876,23",,pending,24-12-2026
+C-1024,Priya Lee,priya24@example.com,+1 555 000 0024,Globex,prospect,ORD-5024,$913.24,USD,cancelled,"January 25, 2024"
+C-1025,Lucas Connor,lucas.connor@,(555) 000-0025,Umbrella,churned,ORD-5025,950.25,usd,refunded,2025/2/26
+C-1026,Fatima Johnson,,5550000026,Stark Industries,,ORD-5026,"$1,126.26",EUR,done,not-a-date
+C-1027,David Hassan,david.hassan@example.com,+15550000027,Hooli,Active ,ORD-5027,921.84 EUR,$,,4/28/24
+C-1021,  OMAR JOHNSON ,omar.johnson@example.com,+15550000021,,active,ORD-5028,1061.28 USD,GBP,completed,2025-05-01
+C-1029,Sofia Lee,  SOFIA.LEE@Example.COM ,,  Contoso  ,ACTIVE,ORD-5029,abc,,COMPLETED,06/02/2026
+C-1030,Sarah Connor,sarah.connor@@example.com,+1 555 000 0030,Cyberdyne,Inactive,ORD-5030,-$31.00,USD,pending,03-07-2024
+C-1031,John Johnson,john31@example.com,(555) 000-0031,Acme Corp,prospect,ORD-5031,"1172,31",usd,cancelled,"August 4, 2025"
+C-1032,Maria Hassan,maria.hassan@,5550000032,Northwind,churned,ORD-5032,$1209.32,EUR,refunded,2026/9/5
+C-1033,James Nguyen,,+15550000033,Initech,,ORD-5033,"1246.133,33",$,done,not-a-date
+C-1034,Aisha Lee,aisha.lee@example.com,123,Globex,Active ,ORD-5034,"$1,134.34",GBP,,11/7/25
+C-1028,  YUKI NGUYEN ,yuki.nguyen@example.com,123,Umbrella,active,ORD-5035,1188.32 EUR,,completed,2026-12-08
+C-1036,Omar Johnson,  OMAR.JOHNSON@Example.COM ,+1 555 000 0036,Stark Industries,ACTIVE,ORD-5036,1357.36 USD,USD,COMPLETED,01/09/2024
+C-1037,Elena Hassan,elena.hassan@@example.com,(555) 000-0037,Hooli,Inactive,ORD-5037,abc,usd,pending,10-02-2025
+C-1038,Noah Nguyen,noah38@example.com,5550000038,,prospect,ORD-5038,-$39.00,EUR,cancelled,"March 11, 2026"
+C-1039,Priya Lee,priya.lee@,+15550000039,  Contoso  ,churned,ORD-5039,"1468,39",$,refunded,2024/4/12
