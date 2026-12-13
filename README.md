@@ -295,4 +295,4 @@ These are adaptation paths, not current dependencies.
 
 ## License
 
-MIT © FuadAbdullah97
+MIT © thefuadabdullah
